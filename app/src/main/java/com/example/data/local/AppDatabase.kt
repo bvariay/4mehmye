@@ -42,7 +42,6 @@ abstract class AppDatabase : RoomDatabase() {
                     AppDatabase::class.java,
                     "hirfa_yemen.db"
                 )
-                    @Suppress("DEPRECATION")
                     .fallbackToDestructiveMigration()
                     .build().also { INSTANCE = it }
             }
