@@ -1,0 +1,6 @@
+{
+  "name": "حرفي اليمن",
+  "description": "تطبيق خدمات الحرفيين والمهنيين في اليمن مع الحجز والمحادثة الفورية والتقييم والموقع الجغرافي والدفع الإلكتروني",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
